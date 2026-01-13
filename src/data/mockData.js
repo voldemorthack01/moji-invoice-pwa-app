@@ -1,0 +1,31 @@
+export const products = [
+    { id: 1, name: "Basmati Rice (10kg)", price: 45.00, unit: "bag", category: "Rice & Grains", image: "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&q=80&w=200&h=200" },
+    { id: 2, name: "Saffron (5g)", price: 35.00, unit: "tin", category: "Spices", image: "https://images.unsplash.com/photo-1627521815185-3bba7d15ae8b?auto=format&fit=crop&q=80&w=200&h=200" },
+    { id: 3, name: "Earl Grey Tea (500g)", price: 18.50, unit: "box", category: "Tea", image: "https://images.unsplash.com/photo-1597327827821-65152a65d702?auto=format&fit=crop&q=80&w=200&h=200" },
+    { id: 4, name: "Tomato Paste (800g)", price: 4.50, unit: "can", category: "Canned Goods", image: "https://images.unsplash.com/photo-1603507316524-ad84c9878b4d?auto=format&fit=crop&q=80&w=200&h=200" },
+    { id: 5, name: "Danish Feta Cheese", price: 12.00, unit: "block", category: "Dairy", image: "https://images.unsplash.com/photo-1586676237751-27ce61b20698?auto=format&fit=crop&q=80&w=200&h=200" },
+    { id: 6, name: "Pistachios (Salted, 1kg)", price: 32.00, unit: "bag", category: "Nuts", image: "https://images.unsplash.com/photo-1587049352847-81a45d05e3d7?auto=format&fit=crop&q=80&w=200&h=200" },
+    { id: 7, name: "Ghormeh Sabzi Herb Mix", price: 6.50, unit: "pack", category: "Canned Goods", image: "https://images.unsplash.com/photo-1629196914565-d81b94d80d19?auto=format&fit=crop&q=80&w=200&h=200" },
+    { id: 8, name: "Lavash Bread (Pack of 5)", price: 4.00, unit: "pack", category: "Rice & Grains", image: "https://images.unsplash.com/photo-1598144018260-264662d5e569?auto=format&fit=crop&q=80&w=200&h=200" },
+    { id: 9, name: "Gaz (Pistachio Nougat)", price: 15.00, unit: "box", category: "Sweets", image: "https://images.unsplash.com/photo-1517240590393-27c13dc50839?auto=format&fit=crop&q=80&w=200&h=200" },
+    { id: 10, name: "Chickpeas (1kg)", price: 5.50, unit: "bag", category: "Rice & Grains", image: "https://images.unsplash.com/photo-1551240177-3e4b0965e69e?auto=format&fit=crop&q=80&w=200&h=200" },
+    { id: 11, name: "Dried Limes (Omani)", price: 8.00, unit: "pack", category: "Spices", image: "https://images.unsplash.com/photo-1628151016768-3e472671b569?auto=format&fit=crop&q=80&w=200&h=200" },
+    { id: 12, name: "Rose Water (500ml)", price: 7.00, unit: "bottle", category: "Sweets", image: "https://images.unsplash.com/photo-1596766795431-7e87b762514d?auto=format&fit=crop&q=80&w=200&h=200" },
+    { id: 13, name: "Barberries (Zereshk)", price: 11.00, unit: "pack", category: "Rice & Grains", image: "https://images.unsplash.com/photo-1502444330042-d1a1ddf9bb5b?auto=format&fit=crop&q=80&w=200&h=200" },
+    { id: 14, name: "Walnuts (Shell on, 1kg)", price: 18.00, unit: "bag", category: "Nuts", image: "https://images.unsplash.com/photo-1510525656606-d7607a759392?auto=format&fit=crop&q=80&w=200&h=200" },
+    { id: 15, name: "Cardamom Pods (100g)", price: 14.00, unit: "pack", category: "Spices", image: "https://images.unsplash.com/photo-1626202377884-3c6628b056ce?auto=format&fit=crop&q=80&w=200&h=200" },
+    { id: 16, name: "Persian Cucumber Pickle", price: 6.00, unit: "jar", category: "Canned Goods", image: "https://images.unsplash.com/photo-1621861783088-34860b298495?auto=format&fit=crop&q=80&w=200&h=200" },
+    { id: 17, name: "Pomegranate Molasses", price: 9.00, unit: "bottle", category: "Canned Goods", image: "https://images.unsplash.com/photo-1647895289945-814d4838637e?auto=format&fit=crop&q=80&w=200&h=200" },
+    { id: 18, name: "Ceylon Tea (Loose Leaf)", price: 16.00, unit: "box", category: "Tea", image: "https://images.unsplash.com/photo-1576092768241-dec231844f66?auto=format&fit=crop&q=80&w=200&h=200" },
+    { id: 19, name: "Halva (Sesame)", price: 10.00, unit: "tub", category: "Sweets", image: "https://images.unsplash.com/photo-1626027878345-42287c80529d?auto=format&fit=crop&q=80&w=200&h=200" },
+    { id: 20, name: "Dates (Medjool, 1kg)", price: 22.00, unit: "box", category: "Sweets", image: "https://images.unsplash.com/photo-1549479361-b58014389617?auto=format&fit=crop&q=80&w=200&h=200" },
+    { id: 21, name: "Sumac (100g)", price: 5.00, unit: "shaker", category: "Spices", image: "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=80&w=200&h=200" },
+];
+
+export const clients = [
+    { id: 1, businessName: "Tehran Market", address: "123 George St, Parramatta NSW 2150", abn: "12 345 678 999", email: "orders@tehranmarket.com.au" },
+    { id: 2, businessName: "Kabab House", address: "45 Church St, Ryde NSW 2112", abn: "98 765 432 101", email: "manager@kababhouse.com" },
+    { id: 3, businessName: "Pars Grocer", address: "88 Victoria Rd, Gladesville NSW 2111", abn: "11 222 333 444", email: "info@parsgrocer.net" },
+    { id: 4, businessName: "Rose Catering", address: "10 Smith St, Chatswood NSW 2067", abn: "55 666 777 888", email: "sales@rosecatering.com" },
+    { id: 5, businessName: "Saffron Restaurant", address: "500 Pacific Hwy, Crows Nest NSW 2065", abn: "99 888 777 666", email: "admin@saffron.com.au" },
+];
