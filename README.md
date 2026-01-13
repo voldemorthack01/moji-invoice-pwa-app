@@ -56,6 +56,9 @@ A robust, offline-first Progressive Web Application (PWA) designed for **Ava Sup
     npm run build
     ```
 
+    Username: Moji
+    Password: 123
+
 ## 🔒 License
 
 **Copyright © 2026 Ava Supermarket. All Rights Reserved.**
